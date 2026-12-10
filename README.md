@@ -1,1 +1,1 @@
-## Solving problem sets in CS50P ##
+Solving problem sets in CS50P
