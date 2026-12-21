@@ -1,11 +1,11 @@
 camel = input("CamelCase: ")
 snake = ""
 
-for _ in camel:
-    if _.isupper():
-       snake += "_" + _.lower()
+for c in camel:
+    if c.isupper():
+       snake += "_" + c.lower()
     else:
-        snake += _
+        snake += c
 
 print(snake)
     
